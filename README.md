@@ -1,5 +1,10 @@
+<<<<<<< HEAD
+# Swarm-Agent-Orchestrator-main
+Swarm Agent Orchestrator is a multi-agent AI project designed to make multiple AI agents work together like a team. Instead of relying on a single AI model to handle everything, the system can divide a task into smaller parts and assign them to specialized agents.
+=======
 # Swarm AI Blog Writer
 
+>>>>>>> 92f9e2b (Initial project setup)
 A production-grade, multi-agent blog generation engine powered by **Pydantic AI structured validation** and **Groq (Llama 3.3 70B)**. Multiple specialized AI agents orchestrate in a synchronized pipeline to create long-form, research-backed blog posts exported as professional PDF reports.
 
 ---
@@ -144,5 +149,8 @@ The `vercel.json` routes all `/api/*` requests to the Flask serverless handler i
 ---
 
 ## License
+<<<<<<< HEAD
+=======
 
 MIT License — Feel free to use and modify for your own projects.
+>>>>>>> 92f9e2b (Initial project setup)
