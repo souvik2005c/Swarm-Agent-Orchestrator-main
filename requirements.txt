@@ -1,0 +1,5 @@
+flask
+openai
+python-dotenv
+fpdf2
+pydantic>=2.0.0
