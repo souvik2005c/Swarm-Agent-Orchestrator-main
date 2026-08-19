@@ -19,3 +19,4 @@ class FinalBlog(BaseModel):
     title: str = Field(description="Final title used for the post")
     content: str = Field(description="The complete blog post in markdown format")
     word_count: int = Field(description="Final word count of the generated content")
+

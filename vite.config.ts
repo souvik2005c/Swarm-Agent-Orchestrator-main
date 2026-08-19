@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [vue()],
   server: {
     proxy: {
-      '/api': 'https://swarm-agent-orchestrator-main.onrender.com'
+      '/api': 'http://127.0.0.1:5000'
     }
   },
   build: {
